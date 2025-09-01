@@ -1,0 +1,18 @@
+# ===== Data =====
+data_path: data/creditcard.csv
+target: Class
+test_size: 0.2
+random_state: 42
+
+# ===== CV / compute =====
+n_splits: 5          # used when fast_mode=false
+n_jobs: -1           # use all cores
+log_level: INFO
+
+# ===== FAST MODE (for quick iteration) =====
+fast_mode: true      # set false for full training
+max_rows: 50000      # subsample rows BEFORE split; 0 = use all
+fast_n_splits: 3     # fewer CV folds in fast mode
+fast_models:         # which model families to try in fast mode
+  - baseline_rf
+  - class_weight_rf

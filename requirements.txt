@@ -1,0 +1,15 @@
+# messaging
+kafka-python
+
+# big data streaming
+pyspark
+
+# deep learning
+torch
+
+# data wrangling (for training notebook)
+pandas
+numpy
+scikit-learn
+matplotlib
+seaborn

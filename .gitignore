@@ -1,0 +1,37 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.env
+.ipynb_checkpoints/
+**/.ipynb_checkpoints/
+
+# Data, models, artifacts
+data/
+model/
+reports/
+checkpoints/
+spark_ckpt/
+*.parquet
+*.orc
+*.delta
+*.csv.gz
+*.pkl
+*.joblib
+
+# Notebooks autosave
+*.nbconvert.ipynb
+
+# OS/editor
+.DS_Store
+.vscode/
+.idea/
+
+# Spark/Java noise
+derby.log
+metastore_db/
+
+# Docker
+*.log
